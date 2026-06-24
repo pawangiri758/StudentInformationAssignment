@@ -49,11 +49,11 @@ section{
 }
 
 .profile-img{
-    width:180px;
-    height:180px;
-    border-radius:50%;
-    display:block;
-    margin:20px auto;
+    width: 200px;
+    height:250px;
+    object-fit:cover;
+    border-radius:0;
+    margin: 20px 0;
 }
 
 table{
